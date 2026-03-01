@@ -1,0 +1,54 @@
+<resources>
+    <!-- App Name -->
+    <string name="app_name">Alexandria Lee Photography</string>
+
+    <!-- Home Screen -->
+    <string name="txt_home">Welcome to Alexandria Lee Photography</string>
+    <string name="btn_portfolio">View Portfolio</string>
+    <string name="btn_services">View Services</string>
+    <string name="btn_book">Book a Session</string>
+
+    <!-- Portfolio Page -->
+    <string name="portfolio_title">Portfolio</string>
+    <string name="btn_couples">Couples</string>
+    <string name="btn_families">Families</string>
+    <string name="btn_kids">Kids</string>
+    <string name="btn_events">Events</string>
+    <string name="btn_home">Home</string>
+    <string name="btn_portfolio_back">Back to Home</string>
+
+    <!--Gallery Page-->
+    <string name="title_Gallery">Gallery</string>
+    <string name="gallery_title_format">%1$s Gallery</string>
+
+    <!--Services Page -->
+    <string name="title_services">Photography Packages</string>
+    <string name="package_label">Select a Package</string>
+    <!-- Package Spinner -->
+    <string-array name="array_packages">
+        <item>Intro Session - 20 Minutes $50</item>
+        <item>Standard Session - 30 Minutes $70</item>
+        <item>Deluxe Mini Session - 45 Minutes $90</item>
+        <item>Event Session (1-2 Hours) - $100</item>
+        <item>Event Session (3-4 Hours) - $275</item>
+    </string-array>
+
+    <!-- Session Request Page -->
+    <string name="title_session">Book a Session</string>
+    <string name="hint_name">Full Name</string>
+    <string name="hint_email">Email Address</string>
+    <string name="hint_phone">Phone Number</string>
+    <string name="hint_date">Select Preferred Date</string>
+    <string name="session_label">Select Session Type</string>
+    <string name="package_label2">Select Package</string>
+    <string name="btn_submit">Submit Request</string>
+
+    <!-- Session Type Spinner -->
+    <string-array name="array_sessionType">
+        <item>Couples Session</item>
+        <item>Family Session</item>
+        <item>Kids Session</item>
+        <item>Event Session</item>
+    </string-array>
+
+</resources>
